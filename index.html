@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="side-bar">
+        <a href="dashboard.html">dashboard</a>
+        <a href="supplierRegistration.html">supplierRegistration</a>
+        <a href="salesRegistration.html">salesRegistration</a>
+      </div>
+      <div class="content">
+        <form style="border:1px solid black;padding: 20px;margin: 20px; border-radius: 15px; ">
+        <section>
+          <h1>Sales Registration</h1>
+          <div class="input-container">
+            <div class="input-section">
+              <label for="salesdate">Sales date</label>
+              <input type="date" />
+            </div>
+            <div class="input-section">
+              <label for="salesperson">Sales person</label>
+              <select name="" id="">
+                <option value="">Sales Representative</option>
+                <option value="1">Nanteza Sharitah</option>
+                <option value="2">Bagiira Isabel</option>
+              </select>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h2>Customer Details</h2>
+          <div class="input-container">
+            <div class="input-section">
+              <label for="name">Name</label>
+              <input id="name" type="text" placeholder="Enter Fullname" />
+              <label for="phonenumber">Phone Number</label>
+              <input
+                id="phonenumber"
+                type="text"
+                placeholder="Enter Phone Number"
+              />
+            </div>
+            <div class="input-section">
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="Enter your Email" />
+              <label for="customertype">Customer Type</label>
+              <select type="" id="">
+                <option>Select customer type</option>
+                <option>Retail</option>
+                <option>Wholesale</option>
+              </select>
+            </div>
+          </div>
+        </section>
+        <section>
+          <h2>Items</h2>
+          <div class="input-container box">
+            <div class="input-section">
+              <label for="pdt">Pdt Id</label>
+              <input id="pdt" />
+              <label>Pdt Id</label>
+              <input id="pdt" />
+            </div>
+            <div class="input-section box">
+              <label for="quantity">Quantity</label>
+              <input id="quantity" type="number" /><label for="quantity"
+                >Quantity</label
+              >
+              <input id="quantity" type="number" />
+            </div>
+            <div class="input-section box">
+              <label for="unitprice">Unit Price</label>
+              <input id="unitprice" type="number" />
+              <label for="unitprice">Unit Price</label>
+              <input id="unitprice" type="number" />
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="end">
+            <button style="border: 0.5px solid blue">Cancel</button>
+            <button style="background-color: blue; color: white">Submit</button>
+          </div>
+        </section>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
